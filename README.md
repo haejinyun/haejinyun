@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**haejinyun/haejinyun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- <div clasName="flex">
+<a href="https://github.com/devxb/gitanimals">
+  <img src="https://render.gitanimals.org/lines/haejinyun?pet-id=758617419369882187&?pet-id=758617419369882189" width="500" height="200"/>
+</a>
+<a href="https://github.com/devxb/gitanimals">
+  <img src="https://render.gitanimals.org/lines/haejinyun?pet-id=758617419369882196&?pet-id=758617419369882189" width="500" height="200"/>
+</a>
+</div> -->
 
-Here are some ideas to get you started:
+  <div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=haejinyun&show_icons=true&theme=react)
+
+</div>
+<p align="center">
+  <a href="https://github.com/devxb/gitanimals">
+    <img src="https://render.gitanimals.org/lines/haejinyun?pet-id=758617419369882187" width="400" height="200" />
+  </a>
+  <a href="https://github.com/devxb/gitanimals">
+    <img src="https://render.gitanimals.org/lines/haejinyun?pet-id=758617419369882196" width="400" height="200" />
+  </a>
+</p>
+
