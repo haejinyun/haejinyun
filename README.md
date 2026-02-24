@@ -11,7 +11,7 @@
 
   <div align="center">
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=haejinyun&show_icons=true&theme=react)
+<!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=haejinyun&show_icons=true&theme=react) -->
 
 </div>
 <p align="center">
